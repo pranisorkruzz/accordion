@@ -1,0 +1,40 @@
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #faf9f6;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  height: 100vh;
+}
+.accordion {
+  background-color: #faf9f6;
+  height: 650px;
+  width: 600px;
+  border-radius: 8px;
+}
+hr {
+  border: 1px solid black;
+}
+
+.question {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+label {
+  cursor: pointer;
+}
+.container {
+  cursor: pointer;
+}
+
+.icon {
+  position: absolute;
+  right: 10px;
+}
+.answer {
+  display: none;
+}
